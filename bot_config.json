@@ -1,0 +1,12 @@
+{
+  "mode": "public",
+  "limit": 1,
+  "enabled": true,
+  "force_channel": true,
+  "force_group": true,
+  "regions": {
+    "BD": true,
+    "GLOBAL": true,
+    "IND": true
+  }
+}
